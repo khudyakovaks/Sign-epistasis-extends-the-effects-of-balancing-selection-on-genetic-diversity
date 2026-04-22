@@ -15,14 +15,14 @@ import matplotlib.pyplot as plt
 # =============================================================================
 
 # Grids
-alphas = np.arange(0.0, 0.5, 0.01)
+alphas = np.arange(0.0, 0.5, 0.01)  # parameter that controls the dominance at locus B
 # alphas = np.arange(0.0, 0.05, 0.001)   # fine grid for zoom
 
 res = np.arange(0.0, 0.6, 0.1)   # recombination rates
 
 # Model parameters
-t = 0.2          # imprinting‑like parameter
-s = 0.1          # selection strength parameter
+t = 0.2          # NFDS parameter
+s = 0.1          # epistatic strength parameter
 n_gen = 5000     # number of generations in iteration
 
 pA0 = 0.1        # initial allele frequency at locus A

@@ -24,7 +24,7 @@ P_A_INIT = 0.5   # initial allele frequency at locus A
 P_B_INIT = 0.5   # initial allele frequency at locus B
 STEP_SIZE = 0.00001  # finite‑difference step size for derivatives
 
-# Alpha range: one of the two blocks should be active
+# Alpha, the dominance at locus B, range: one of the two blocks should be active
 ALPHAS = np.arange(0.000, 0.0234, 0.0001)   # for t > s
 # ALPHAS = np.arange(0.05, 0.181, 0.001)    # for s > t
 
